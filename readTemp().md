@@ -1,4 +1,4 @@
-# temperature = readTemp(deviceNumber);
+## temperature = readTemp(deviceNumber);
 
 This function returns a signed 16 bit integer representing the temperature of the thermometer requested. The value is in units of 0.0625&deg;C. This has been done so that no floating point is required by the library and the user can choose how to best convert this to Celsius or Fahrenheit (or Kelvin or Rankine). If called with an invalid device number it will return INT16_MIN (-32767).
 
