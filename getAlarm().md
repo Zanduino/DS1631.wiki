@@ -52,7 +52,7 @@ The alarm condition remains set until it no longer applies.
           Serial.print(F(" "));
           if (alarmCode&1) Serial.print(F("(low)"));
           if (alarmCode&2) Serial.print(F("(high)"));
-          Serial.print(F(" alarm raised."));
+          Serial.print(F(" raised."));
           Serial.println();
         }  // of if-then an alarm has been raised
       } // of for-next each thermometer loop
