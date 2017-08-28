@@ -17,8 +17,8 @@ alarmType 0 sets the low temperature alarm, any other alarmType will set the hig
         delay(3000);
       } // of loop until device is located
       for (uint8_t i=0;i<DS1631.thermometers;i++) {
-        DS1631.setAlarmTemperature(i,0,DS1631.readTemp(i)-32); // set low alarm to ambient minus 2°C
-        DS1631.setAlarmTemperature(i,0,DS1631.readTemp(i)+32); // set low alarm to ambient plus  2°C
+        DS1631.setAlarmTemperature(i,0,DS1631.readTemp(i)-32); // low alarm to ambient minus 2°C
+        DS1631.setAlarmTemperature(i,0,DS1631.readTemp(i)+32); // high alarm to ambient plus 2°C
       }
     ...
     } // of setup
