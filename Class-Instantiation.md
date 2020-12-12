@@ -1,4 +1,4 @@
-The DS1631 class has no parameters. It uses [I2C](https://www.arduino.cc/en/Reference/Wire) where the 2 pins are predefined and the DS1631 has a fixed range of 8 possible I2C addresses. Instantiating the class does not check to see if the DS1631 is present, that is done as part of the [begin()](https://github.com/SV-Zanshin/DS1631/wiki/begin()) method.
+The DS1631 class has no parameters. It uses [I2C](https://www.arduino.cc/en/Reference/Wire) where the 2 pins are predefined and the DS1631 has a fixed range of 8 possible I2C addresses. Instantiating the class does not check to see if the DS1631 is present, that is done as part of the [begin()](https://github.com/Zanduino/DS1631/wiki/begin()) method.
 
 ***
 

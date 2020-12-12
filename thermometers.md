@@ -1,4 +1,4 @@
-This variable contains the number of DS1631 thermometers detected during a call the [begin()](https://github.com/SV-Zanshin/DS1631/wiki/begin()) function. Note - while this variable is not protected and can be changed, the results will be unpredictable thereafter if an out-of-bounds value is set.
+This variable contains the number of DS1631 thermometers detected during a call the [begin()](https://github.com/Zanduino/DS1631/wiki/begin()) function. Note - while this variable is not protected and can be changed, the results will be unpredictable thereafter if an out-of-bounds value is set.
 
 ***
 

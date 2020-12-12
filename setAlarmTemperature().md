@@ -1,6 +1,6 @@
 ## setAlarmTemperature(device, alarmType, alarmTemperature)
 
-This function sets either the low or the high alarm temperature alarm. When the alarm's threshold is reached the alarm state is set and can be read using [getAlarm](https://github.com/SV-Zanshin/DS1631/wiki/getAlarm()) and the alarm will also set the alarm pin on the DS1631 chip, the polarity of which is user-definable and can be set or changed using [setPolarity](https://github.com/SV-Zanshin/DS1631/wiki/setPolarity()).
+This function sets either the low or the high alarm temperature alarm. When the alarm's threshold is reached the alarm state is set and can be read using [getAlarm](https://github.com/Zanduino/DS1631/wiki/getAlarm()) and the alarm will also set the alarm pin on the DS1631 chip, the polarity of which is user-definable and can be set or changed using [setPolarity](https://github.com/Zanduino/DS1631/wiki/setPolarity()).
 
 alarmType 0 sets the low temperature alarm, any other alarmType will set the high temperature alarm. The "alarmTemperature" is specified in internal units of 0.0625&deg;C.  So setting an alarm temperature of 28.5&degC would be 28.5/0.0625 = 456.
 

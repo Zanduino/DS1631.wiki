@@ -1,6 +1,6 @@
 ## begin([I2CSpeed]);
 
-This function must be called to initialize the DS1631 class. The DS1631 can have one of up to 8 different addresses and the library supports up to all 8 addresses being used. The optional boolean return value is set to false if no DS1631 is not detected otherwise it returns the number of thermometers detected. This number can also be retrieved with [thermometers](https://github.com/SV-Zanshin/DS1631/wiki/thermometers).
+This function must be called to initialize the DS1631 class. The DS1631 can have one of up to 8 different addresses and the library supports up to all 8 addresses being used. The optional boolean return value is set to false if no DS1631 is not detected otherwise it returns the number of thermometers detected. This number can also be retrieved with [thermometers](https://github.com/Zanduino/DS1631/wiki/thermometers).
 
 The optional "I2CSpeed" parameter defaults to a bus speed of 100KHz ("I2C_STANDARD_MODE") but can also be raised to 400KHz by passing the constant "I2C_FAST_MODE".
 
